@@ -123,5 +123,7 @@ npm run dev
 **'reset' is not recognized** — that's a unix command, ignore it.
 just run commands one at a time in powershell.
 
+made with love by ruslan❤️
+
 **cannot find path ...server\client** — make sure you `cd` into
 the right folder before running commands. always check with `pwd`.
